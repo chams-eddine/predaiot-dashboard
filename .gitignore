@@ -1,6 +1,9 @@
 node_modules/
 venv/
-__pycache__/
+backend/venv/
+frontend/node_modules/
 .env
-build/
+__pycache__/
+*.pyc
 .DS_Store
+build/
